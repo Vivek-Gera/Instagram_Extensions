@@ -33,7 +33,7 @@ cl.login(USERNAME, PASSWORD, verification_code=verification_code)
 print("Logged in successfully :)")
 
 # Target account
-target_username = "chrisburkard"
+target_username = "username of the public profile"
 target_user_id = cl.user_id_from_username(target_username)
 
 # Get followers (adjust amount as needed)
